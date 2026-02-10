@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8f3f7; /* paleta: fondo suave */
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Contenedor principal */
+.container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* Título */
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #d03d00; /* paleta: título */
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+/* Contenedor de botones */
+.buttons-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Estilos de botones */
+.btn {
+    padding: 12px 35px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Botón Sí */
+.btn-yes {
+    background-color: #aa0c10; /* paleta: botón Sí (rojo profundo) */
+    color: #fff;
+    transform-origin: center center;
+    transition: transform 260ms cubic-bezier(.2,.9,.2,1), box-shadow 260ms;
+    box-shadow: 0 6px 20px rgba(170,12,16,0.18);
+}
+
+.btn-yes:hover {
+    transform: scale(1.04);
+}
+
+/* Botón No */
+.btn-no {
+    background-color: #a5cbd8; /* paleta: botón No */
+    color: #08323a;
+}
+
+/* Respuesta */
+.response-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.response-text {
+    font-size: 2rem;
+    color: #f97e66; /* acento secundario */
+    text-align: center;
+}
+
+/* Marcadores para GIFs */
+.gif-hero, .gif-celebration {
+    width: 220px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    color: #aa0c10;
+}
+.gif-hero img, .gif-celebration img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Ajustes de accesibilidad y límite visual */
+.buttons-container { gap: 18px; }
+.btn { transition: transform 220ms ease, box-shadow 220ms ease; }
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .btn {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
+}

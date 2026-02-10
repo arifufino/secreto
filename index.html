@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi Valentín?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <!-- Espacio para GIF principal (recomendado: colocar archivo en /gifs/hero.gif -> 180x180) -->
+            <div class="gif-hero" id="heroGif">
+                <img src="https://media1.tenor.com/m/sj_72_YvuoMAAAAC/snoopy-snoopy-love.gif" alt="Hero GIF">
+            </div>
+
+            <!-- Texto principal -->
+            <h1 class="title">¿Quieres ser mi Valentín?</h1>
+
+            <!-- Botones -->
+            <div class="buttons-container" id="buttonsContainer">
+                <button class="btn btn-yes yes-button" id="yesBtn">Sí</button>
+                <button class="btn btn-no no-button" id="noBtn">No</button>
+            </div>
+            
+            <!-- Mensaje de respuesta (oculto) -->
+            <div class="response-container" id="responseContainer" style="display: none;">
+                <h2 class="response-text">Gracias, te ganaste una comida gratis. 💕</h2>
+                <!-- Espacio para GIF de celebración (pon archivo en /gifs/celebration.gif -> 180x180) -->
+                <div class="gif-celebration" id="celebrationGif">
+                    <!-- Si tienes un GIF, ponlo aquí: <img src="gifs/celebration.gif" alt="Celebration GIF"> -->
+                    GIF: coloca tu archivo en /gifs/celebration.gif (recomendado 180x180)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
